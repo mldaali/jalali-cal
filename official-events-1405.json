@@ -2,7 +2,7 @@
   "source": "https://www.time.ir/event-year",
   "authority": "University of Tehran Geophysics Institute Calendar Center",
   "year": 1405,
-  "syncedAt": "2026-12-01T22:22:00.381Z",
+  "syncedAt": "2027-01-01T12:19:11.740Z",
   "totalDays": 365,
   "totalHolidays": 26,
   "holidays": [
@@ -190,7 +190,8 @@
       "jalaliDate": "9/12/1405",
       "hijriDate": "21 رمضان",
       "titles": [
-        "شهادت حضرت علی  (ع)"
+        "شهادت حضرت علی  (ع)",
+        "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]"
       ]
     },
     {
@@ -7338,7 +7339,7 @@
       "events": [
         {
           "id": 111,
-          "title": "روز جهانی معلولان (کم‌توانان)",
+          "title": "روز جهانی افراد دارای معلولیت",
           "base": 1,
           "category": "international",
           "isHoliday": false,
@@ -7586,7 +7587,19 @@
       },
       "isHoliday": false,
       "isWeekend": false,
-      "events": []
+      "events": [
+        {
+          "id": 963,
+          "title": "سالروز نجات آذربایجان",
+          "base": 0,
+          "category": "national",
+          "isHoliday": false,
+          "dateString": "۲۱ آذر",
+          "hijriYear": 1448,
+          "hijriMonth": 7,
+          "hijriDay": 2
+        }
+      ]
     },
     "9-22": {
       "jalali": {
@@ -7909,6 +7922,17 @@
           "hijriYear": 1448,
           "hijriMonth": 7,
           "hijriDay": 14
+        },
+        {
+          "id": 1010,
+          "title": "روز ملی ثبت احوال",
+          "base": 0,
+          "category": "national",
+          "isHoliday": false,
+          "dateString": "۳ دی",
+          "hijriYear": 1448,
+          "hijriMonth": 7,
+          "hijriDay": 14
         }
       ]
     },
@@ -7960,6 +7984,17 @@
           "category": "international",
           "isHoliday": false,
           "dateString": "December 25",
+          "hijriYear": 1448,
+          "hijriMonth": 7,
+          "hijriDay": 15
+        },
+        {
+          "id": 1012,
+          "title": "روز بزرگداشت رودکی پدر شعر پارسی",
+          "base": 0,
+          "category": "national",
+          "isHoliday": false,
+          "dateString": "۴ دی",
           "hijriYear": 1448,
           "hijriMonth": 7,
           "hijriDay": 15
@@ -8194,19 +8229,7 @@
       },
       "isHoliday": false,
       "isWeekend": false,
-      "events": [
-        {
-          "id": 399,
-          "title": "روز حافظ",
-          "base": 0,
-          "category": "national",
-          "isHoliday": false,
-          "dateString": "۱۲ دی",
-          "hijriYear": 1448,
-          "hijriMonth": 7,
-          "hijriDay": 23
-        }
-      ]
+      "events": []
     },
     "10-13": {
       "jalali": {
@@ -9735,6 +9758,17 @@
           "hijriYear": 1448,
           "hijriMonth": 9,
           "hijriDay": 21
+        },
+        {
+          "id": 1013,
+          "title": "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]",
+          "base": 0,
+          "category": "national",
+          "isHoliday": true,
+          "dateString": "۹ اسفند",
+          "hijriYear": 1448,
+          "hijriMonth": 9,
+          "hijriDay": 21
         }
       ]
     },
@@ -10036,7 +10070,19 @@
       },
       "isHoliday": false,
       "isWeekend": true,
-      "events": []
+      "events": [
+        {
+          "id": 1011,
+          "title": "روز بزرگداشت حکیم نظامی گنجوی",
+          "base": 0,
+          "category": "national",
+          "isHoliday": false,
+          "dateString": "۲۱ اسفند",
+          "hijriYear": 1448,
+          "hijriMonth": 10,
+          "hijriDay": 3
+        }
+      ]
     },
     "12-22": {
       "jalali": {
@@ -10143,6 +10189,17 @@
         {
           "id": 953,
           "title": "روز بزرگداشت اختر چرخ ادب، پروین اعتصامی",
+          "base": 0,
+          "category": "national",
+          "isHoliday": false,
+          "dateString": "۲۵ اسفند",
+          "hijriYear": 1448,
+          "hijriMonth": 10,
+          "hijriDay": 7
+        },
+        {
+          "id": 1014,
+          "title": "جشن چهارشنبه سوری",
           "base": 0,
           "category": "national",
           "isHoliday": false,
@@ -11422,7 +11479,7 @@
     },
     {
       "jalaliDate": "9-12",
-      "title": "روز جهانی معلولان (کم‌توانان)",
+      "title": "روز جهانی افراد دارای معلولیت",
       "category": "international",
       "isHoliday": false,
       "dateString": "December 3"
@@ -11461,6 +11518,13 @@
       "category": "international",
       "isHoliday": false,
       "dateString": "December 11"
+    },
+    {
+      "jalaliDate": "9-21",
+      "title": "سالروز نجات آذربایجان",
+      "category": "national",
+      "isHoliday": false,
+      "dateString": "۲۱ آذر"
     },
     {
       "jalaliDate": "9-22",
@@ -11512,6 +11576,13 @@
       "dateString": "۳ دی"
     },
     {
+      "jalaliDate": "10-3",
+      "title": "روز ملی ثبت احوال",
+      "category": "national",
+      "isHoliday": false,
+      "dateString": "۳ دی"
+    },
+    {
       "jalaliDate": "10-4",
       "title": "وفات حضرت زینب (س)",
       "category": "religious",
@@ -11531,6 +11602,13 @@
       "category": "international",
       "isHoliday": false,
       "dateString": "December 25"
+    },
+    {
+      "jalaliDate": "10-4",
+      "title": "روز بزرگداشت رودکی پدر شعر پارسی",
+      "category": "national",
+      "isHoliday": false,
+      "dateString": "۴ دی"
     },
     {
       "jalaliDate": "10-5",
@@ -11573,13 +11651,6 @@
       "category": "international",
       "isHoliday": false,
       "dateString": "January 1"
-    },
-    {
-      "jalaliDate": "10-12",
-      "title": "روز حافظ",
-      "category": "national",
-      "isHoliday": false,
-      "dateString": "۱۲ دی"
     },
     {
       "jalaliDate": "10-13",
@@ -11813,6 +11884,13 @@
       "dateString": "۲۱ رمضان"
     },
     {
+      "jalaliDate": "12-9",
+      "title": "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]",
+      "category": "national",
+      "isHoliday": true,
+      "dateString": "۹ اسفند"
+    },
+    {
       "jalaliDate": "12-10",
       "title": "شب قدر",
       "category": "religious",
@@ -11848,6 +11926,13 @@
       "dateString": "۲ شوال"
     },
     {
+      "jalaliDate": "12-21",
+      "title": "روز بزرگداشت حکیم نظامی گنجوی",
+      "category": "national",
+      "isHoliday": false,
+      "dateString": "۲۱ اسفند"
+    },
+    {
       "jalaliDate": "12-23",
       "title": "روز جهانی عدد پی  π",
       "category": "international",
@@ -11864,6 +11949,13 @@
     {
       "jalaliDate": "12-25",
       "title": "روز بزرگداشت اختر چرخ ادب، پروین اعتصامی",
+      "category": "national",
+      "isHoliday": false,
+      "dateString": "۲۵ اسفند"
+    },
+    {
+      "jalaliDate": "12-25",
+      "title": "جشن چهارشنبه سوری",
       "category": "national",
       "isHoliday": false,
       "dateString": "۲۵ اسفند"
